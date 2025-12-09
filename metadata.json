@@ -1,0 +1,5 @@
+{
+  "name": "Agent-Ready Inspector",
+  "description": "A tool to analyze webpages for accessibility and AI-agent readiness using Gemini.",
+  "requestFramePermissions": []
+}
